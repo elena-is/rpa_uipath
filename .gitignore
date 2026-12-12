@@ -1,0 +1,14 @@
+# Foldere locale si cache UiPath
+**/.local/
+**/.settings/
+**/.tmh/
+**/.screenshots/
+**/*.log
+
+# Fisiere temporare si output-uri generate la testare
+**/Data/Temp/
+**/Data/Output/
+
+# Fisiere de sistem
+Thumbs.db
+.DS_Store
